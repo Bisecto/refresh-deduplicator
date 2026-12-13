@@ -1,0 +1,34 @@
+{
+  "name": "refresh-deduplicator",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency TypeScript utility to deduplicate concurrent async refresh operations by key with a configurable TTL.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-strip-types --test test/index.test.ts"
+  },
+  "keywords": [
+    "refresh",
+    "deduplicate",
+    "singleflight",
+    "auth",
+    "token",
+    "async",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
